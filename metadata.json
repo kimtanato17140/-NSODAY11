@@ -1,0 +1,7 @@
+{
+  "name": "Thai Tea Market",
+  "description": "Connect Thai tea farmers directly with customers through a marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
